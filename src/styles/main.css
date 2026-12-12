@@ -2,11 +2,11 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #1d3326;
+    background-color: #1d2b3d;
 }
 
 header {
-    background: #3c6040;
+    background: #1d3d64 url("../assets/bg.png") repeat;
     color: #ffffff;
     padding: 20px;
     text-align: center;
@@ -29,7 +29,7 @@ h1 {
 section {
     padding: 20px;
     margin: 20px;
-    background: #f4fff4;
+    background: #f4f8ff;
     border-radius: 5px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
