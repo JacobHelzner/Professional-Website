@@ -8,8 +8,18 @@ body {
 header {
     background: #3c6040;
     color: #ffffff;
-    padding: 20px 0;
+    padding: 20px;
     text-align: center;
+}
+
+.profile-picture {
+    display: block;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 16px;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 h1 {
